@@ -1,0 +1,55 @@
+age,gender,location,income_level,education,marital_status,occupation,family_size,recency,frequency,monetary,visits,duration,actions,avg_cart_value,cart_abandonment_rate,product_category_preference,preferred_device,preferred_time,email_engagement,social_media_engagement,loyalty_program_member,discount_usage,return_customer_rate,customer_support_tickets,avg_rating_given,wishlist_items,referral_count,account_age_days
+28,Female,Urban,High,Master,Single,Employed,2,15.2,8,28500.50,24,180.5,18,2450.75,0.32,Electronics,Mobile,Evening,0.85,0.72,1,0.78,0.15,2.1,4.8,12,3,456
+45,Male,Suburban,Medium,Bachelor,Married,Employed,4,8.7,6,12450.25,18,95.3,12,1875.30,0.45,Clothing,Desktop,Afternoon,0.68,0.54,1,0.65,0.22,1.8,4.2,8,2,892
+48,Male,Rural,High,Master,Married,Business,2,28.6,15,35200.90,24,220.8,18,3200.75,0.25,Sports,Tablet,Morning,0.62,0.51,1,0.72,0.15,2.1,3.9,15,4,789
+29,Female,Urban,Low,High School,Single,Employed,2,8.7,6,8900.75,15,45.8,8,1250.50,0.41,Home,Mobile,Evening,0.91,0.88,0,0.45,0.08,0.9,4.7,6,1,234
+41,Male,Suburban,Medium,Master,Married,Unemployed,5,35.3,3,6500.30,12,65.2,6,980.40,0.65,Beauty,Mobile,Afternoon,0.38,0.32,1,0.88,0.42,4.1,3.6,18,1,567
+26,Female,Urban,High,Bachelor,Single,Employed,1,6.8,11,19800.40,20,125.4,14,1680.75,0.28,Books,Desktop,Morning,0.84,0.76,1,0.56,0.12,0.8,4.9,7,3,278
+53,Male,Rural,Medium,High School,Married,Retired,2,52.6,4,18500.45,16,88.4,9,1450.70,0.44,Electronics,Mobile,Night,0.31,0.25,1,0.91,0.38,3.5,3.2,20,2,456
+31,Female,Urban,Low,Master,Single,Student,1,18.9,7,7200.30,14,35.7,7,890.60,0.58,Clothing,Mobile,Evening,0.73,0.69,0,0.52,0.19,1.2,3.8,4,1,123
+44,Male,Urban,High,Bachelor,Married,Business,4,22.1,10,28900.60,21,195.6,15,2850.80,0.29,Electronics,Desktop,Afternoon,0.55,0.47,1,0.75,0.21,2.4,4.3,16,5,789
+27,Female,Suburban,Medium,High School,Single,Employed,2,25.8,5,12400.55,18,78.5,10,1350.40,0.49,Home,Mobile,Morning,0.68,0.59,1,0.69,0.28,2.9,4.0,8,2,345
+50,Male,Rural,Low,Master,Married,Business,3,38.4,6,11200.55,17,58.9,8,1120.25,0.71,Sports,Tablet,Night,0.28,0.22,1,0.94,0.41,3.8,3.5,19,1,567
+33,Female,Urban,High,Bachelor,Single,Employed,1,9.7,12,24800.80,23,167.9,18,2650.90,0.36,Beauty,Desktop,Evening,0.81,0.74,1,0.63,0.14,1.7,4.6,10,4,678
+46,Male,Suburban,Medium,High School,Married,Employed,4,16.3,9,22400.70,20,134.6,13,1980.50,0.33,Home,Mobile,Afternoon,0.64,0.58,1,0.71,0.26,2.7,4.1,15,3,456
+24,Female,Urban,Low,Master,Single,Student,1,41.7,4,5800.25,11,42.3,5,750.30,0.76,Books,Mobile,Morning,0.46,0.39,0,0.85,0.33,4.2,3.4,6,1,89
+39,Male,Rural,High,Bachelor,Married,Business,2,19.4,8,18900.45,17,108.7,11,1780.60,0.37,Electronics,Desktop,Night,0.52,0.48,1,0.73,0.24,2.6,4.2,12,5,789
+28,Female,Suburban,Medium,High School,Single,Employed,2,11.6,7,17800.90,18,112.7,12,1890.60,0.27,Clothing,Mobile,Evening,0.84,0.81,1,0.56,0.16,1.9,4.8,9,2,345
+51,Male,Urban,Low,Master,Married,Retired,2,45.3,3,9800.40,13,58.9,6,1120.25,0.62,Sports,Mobile,Afternoon,0.26,0.19,1,0.96,0.46,4.1,3.1,21,1,123
+36,Female,Urban,High,Bachelor,Single,Employed,1,13.8,10,21200.60,22,156.8,16,2350.75,0.43,Beauty,Desktop,Morning,0.79,0.72,1,0.61,0.15,1.6,4.7,11,4,789
+43,Male,Suburban,Medium,High School,Married,Employed,4,23.6,7,15600.75,19,98.7,11,1670.50,0.58,Home,Mobile,Night,0.68,0.62,1,0.75,0.27,3.2,4.0,14,3,456
+30,Female,Urban,Low,Master,Single,Student,1,26.5,6,8900.55,15,67.3,8,1080.30,0.71,Books,Mobile,Evening,0.48,0.43,0,0.82,0.31,3.9,4.5,7,2,123
+47,Male,Rural,Medium,Bachelor,Married,Business,3,31.2,5,13500.25,16,78.5,9,1350.70,0.36,Sports,Tablet,Afternoon,0.51,0.44,1,0.78,0.33,3.4,3.9,17,2,456
+34,Female,Urban,High,Master,Single,Employed,2,14.3,9,19800.70,21,124.9,14,2120.80,0.42,Electronics,Desktop,Morning,0.87,0.81,1,0.62,0.17,1.7,4.8,10,4,678
+49,Male,Suburban,Low,High School,Married,Unemployed,5,36.9,4,7800.30,12,52.7,6,890.50,0.66,Home,Mobile,Night,0.29,0.24,1,0.89,0.43,4.3,3.4,16,1,234
+25,Female,Urban,Medium,Bachelor,Single,Employed,1,7.9,11,25600.90,24,178.6,17,2890.70,0.41,Clothing,Mobile,Evening,0.86,0.79,1,0.64,0.18,1.3,4.8,12,4,890
+52,Male,Rural,High,Master,Married,Business,2,24.5,8,19800.45,17,108.9,11,1780.50,0.39,Electronics,Desktop,Afternoon,0.62,0.55,1,0.73,0.23,2.8,4.3,13,5,789
+32,Female,Suburban,Medium,High School,Single,Employed,2,17.6,6,13400.60,15,78.5,9,1450.30,0.54,Beauty,Mobile,Morning,0.71,0.63,1,0.67,0.22,2.1,4.6,8,2,345
+48,Male,Urban,Low,Master,Married,Retired,2,39.6,5,11800.55,14,68.7,8,1250.60,0.52,Sports,Mobile,Night,0.37,0.31,1,0.88,0.41,3.7,3.8,17,1,345
+37,Female,Urban,High,Master,Single,Employed,1,10.5,10,22800.80,22,145.8,15,2450.90,0.44,Beauty,Desktop,Morning,0.77,0.68,1,0.58,0.16,1.5,4.7,11,4,789
+45,Male,Suburban,Medium,High School,Married,Employed,4,20.7,7,16800.80,20,125.4,14,2120.70,0.47,Home,Mobile,Afternoon,0.68,0.62,1,0.71,0.26,2.9,4.1,15,4,890
+29,Female,Urban,Low,Master,Single,Student,1,32.8,4,7800.25,11,42.3,5,890.40,0.76,Clothing,Mobile,Evening,0.41,0.35,0,0.85,0.34,4.2,3.7,7,2,123
+53,Male,Rural,Medium,Bachelor,Married,Business,3,30.2,6,14800.55,16,78.5,9,1350.70,0.36,Sports,Tablet,Afternoon,0.51,0.44,1,0.78,0.33,3.4,3.9,18,2,456
+38,Female,Urban,High,Master,Single,Employed,2,15.7,9,21200.60,21,134.6,16,2350.70,0.43,Beauty,Desktop,Morning,0.79,0.73,1,0.61,0.17,1.6,4.9,11,4,678
+46,Male,Suburban,Low,High School,Married,Unemployed,5,35.9,4,8900.30,12,52.7,6,980.45,0.71,Home,Mobile,Night,0.32,0.26,1,0.91,0.44,4.3,3.4,16,1,234
+40,Female,Urban,Medium,Bachelor,Single,Employed,1,11.8,8,17800.90,18,98.7,12,1890.60,0.53,Books,Tablet,Evening,0.76,0.69,1,0.68,0.19,2.1,4.6,12,3,678
+51,Male,Urban,Low,Master,Married,Retired,2,42.8,3,6800.25,11,38.7,5,750.40,0.73,Sports,Mobile,Afternoon,0.26,0.19,1,0.96,0.46,4.1,3.1,21,1,123
+34,Female,Urban,High,Master,Single,Employed,1,12.9,11,25600.90,24,178.6,17,2890.80,0.41,Clothing,Mobile,Evening,0.86,0.79,1,0.64,0.18,1.3,4.8,12,4,678
+49,Male,Rural,High,Master,Married,Business,2,26.7,8,19800.45,17,108.9,12,1780.60,0.37,Electronics,Desktop,Night,0.55,0.48,1,0.71,0.24,2.6,4.2,13,5,789
+41,Female,Suburban,Medium,High School,Single,Employed,3,18.9,6,13400.60,17,89.5,10,1450.30,0.52,Beauty,Mobile,Evening,0.71,0.63,1,0.67,0.22,2.8,4.4,13,3,456
+54,Male,Rural,Medium,Bachelor,Married,Business,3,33.4,6,14800.55,16,78.5,9,1350.70,0.36,Sports,Tablet,Afternoon,0.51,0.44,1,0.78,0.33,3.4,3.9,19,2,456
+35,Female,Urban,High,Master,Single,Employed,2,14.3,9,21200.70,21,134.6,16,2350.70,0.42,Electronics,Desktop,Morning,0.87,0.81,1,0.62,0.17,1.7,4.8,10,4,678
+47,Male,Suburban,Low,High School,Married,Unemployed,5,36.9,4,8900.30,12,52.7,6,980.45,0.71,Home,Mobile,Night,0.32,0.26,1,0.91,0.44,4.3,3.4,16,1,234
+39,Female,Urban,Medium,Bachelor,Single,Employed,1,13.8,8,17800.90,18,98.7,12,1890.60,0.53,Books,Tablet,Evening,0.76,0.69,1,0.68,0.19,2.1,4.6,11,3,678
+52,Male,Rural,High,Master,Married,Business,2,24.5,7,19800.45,17,108.9,11,1780.50,0.39,Electronics,Desktop,Afternoon,0.62,0.55,1,0.73,0.23,2.8,4.3,13,5,789
+30,Female,Urban,Low,Master,Single,Student,1,27.5,6,8900.55,15,67.3,8,1080.30,0.71,Books,Mobile,Evening,0.48,0.43,0,0.82,0.31,3.9,4.5,7,2,123
+48,Male,Urban,Low,Master,Married,Retired,2,39.6,5,11800.55,14,68.7,8,1250.60,0.52,Sports,Mobile,Night,0.37,0.31,1,0.88,0.41,3.7,3.8,17,1,345
+36,Female,Urban,High,Master,Single,Employed,1,12.9,10,24500.90,23,156.8,17,2650.80,0.43,Beauty,Desktop,Morning,0.79,0.73,1,0.61,0.15,1.6,4.7,11,4,678
+43,Male,Suburban,Medium,High School,Married,Employed,4,21.8,7,15600.75,19,98.7,11,1670.50,0.56,Home,Mobile,Night,0.68,0.62,1,0.75,0.27,3.2,4.0,14,3,456
+33,Female,Urban,Low,Master,Single,Student,1,29.7,5,9200.40,13,58.9,7,1180.60,0.69,Clothing,Mobile,Evening,0.48,0.42,0,0.82,0.31,3.9,3.6,8,2,234
+53,Male,Rural,Medium,Bachelor,Married,Business,3,31.2,6,14800.55,16,78.5,9,1350.70,0.36,Sports,Tablet,Afternoon,0.51,0.44,1,0.78,0.33,3.4,3.9,18,2,456
+37,Female,Urban,High,Master,Single,Employed,1,15.7,9,21200.80,22,145.8,15,2450.90,0.44,Beauty,Desktop,Morning,0.79,0.72,1,0.58,0.16,1.6,4.9,11,4,678
+46,Male,Suburban,Low,High School,Married,Unemployed,5,35.9,4,8900.30,12,52.7,6,980.45,0.71,Home,Mobile,Night,0.32,0.26,1,0.91,0.44,4.3,3.4,16,1,234
+40,Female,Urban,Medium,Bachelor,Single,Employed,1,11.8,8,17800.90,18,98.7,12,1890.60,0.53,Books,Tablet,Evening,0.76,0.69,1,0.68,0.19,2.1,4.6,12,3,678
+51,Male,Urban,Low,Master,Married,Retired,2,42.8,3,6800.25,11,38.7,5,750.40,0.73,Sports,Mobile,Afternoon,0.26,0.19,1,0.96,0.46,4.1,3.1,21,1,123
+54,Male,Rural,Medium,Bachelor,Married,Business,3,32.4,6,14800.55,16,78.5,9,1350.70,0.36,Sports,Tablet,Afternoon,0.51,0.44,1,0.78,0.33,3.4,3.9,19,2,456

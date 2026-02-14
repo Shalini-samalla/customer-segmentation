@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Segmentation System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-users-cog"></i>
+                    <h1>Customer Segmentation</h1>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-outline btn-sm" onclick="showHelp()">
+                        <i class="fas fa-question-circle"></i> Help
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Welcome Section -->
+            <section id="welcomeSection" class="welcome-section">
+                <div class="welcome-card">
+                    <div class="welcome-header">
+                        <i class="fas fa-chart-line"></i>
+                        <h2>Customer Segmentation System</h2>
+                        <p>Advanced RFMVDA-based customer analysis</p>
+                    </div>
+                    <div class="welcome-content">
+                        <div class="feature-grid">
+                            <div class="feature-card" onclick="startQuickPrediction()">
+                                <div class="feature-icon">
+                                    <i class="fas fa-user-chart"></i>
+                                </div>
+                                <h3>Quick Prediction</h3>
+                                <p>Predict customer segment with detailed RFMVDA analysis</p>
+                            </div>
+                            <div class="feature-card" onclick="viewAnalytics()">
+                                <div class="feature-icon">
+                                    <i class="fas fa-chart-bar"></i>
+                                </div>
+                                <h3>Analytics Dashboard</h3>
+                                <p>View detailed analytics and insights</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Prediction Section -->
+            <section id="predictionSection" class="prediction-section" style="display: none;">
+                <div class="card">
+                    <div class="card-header">
+                        <h2><i class="fas fa-user-chart"></i> Customer Prediction</h2>
+                        <button class="btn btn-outline btn-sm" onclick="backToWelcome()">
+                            <i class="fas fa-arrow-left"></i> Back
+                        </button>
+                    </div>
+                    <div class="card-body">
+                        <form id="predictionForm" class="prediction-form">
+                            <!-- Step 1: Basic Information -->
+                            <div class="form-step" id="step1">
+                                <div class="step-header">
+                                    <h3><i class="fas fa-user"></i> Step 1: Basic Information</h3>
+                                    <div class="step-indicator">
+                                        <span class="active">1</span>
+                                        <span>2</span>
+                                        <span>3</span>
+                                        <span>4</span>
+                                    </div>
+                                </div>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="age">
+                                            <i class="fas fa-birthday-cake"></i> Age
+                                            <span class="help-icon" onclick="showFieldHelp('age')">?</span>
+                                        </label>
+                                        <input type="number" id="age" name="age" min="18" max="100" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="gender">
+                                            <i class="fas fa-venus-mars"></i> Gender
+                                            <span class="help-icon" onclick="showFieldHelp('gender')">?</span>
+                                        </label>
+                                        <select id="gender" name="gender" required>
+                                            <option value="">Select Gender</option>
+                                            <option value="Male">Male</option>
+                                            <option value="Female">Female</option>
+                                            <option value="Other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="location">
+                                            <i class="fas fa-map-marker-alt"></i> Location
+                                            <span class="help-icon" onclick="showFieldHelp('location')">?</span>
+                                        </label>
+                                        <select id="location" name="location" required>
+                                            <option value="">Select Location</option>
+                                            <option value="Urban">Urban</option>
+                                            <option value="Suburban">Suburban</option>
+                                            <option value="Rural">Rural</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="income_level">
+                                            <i class="fas fa-dollar-sign"></i> Income Level
+                                            <span class="help-icon" onclick="showFieldHelp('income_level')">?</span>
+                                        </label>
+                                        <select id="income_level" name="income_level" required>
+                                            <option value="">Select Income Level</option>
+                                            <option value="Low">Low</option>
+                                            <option value="Medium">Medium</option>
+                                            <option value="High">High</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="education">
+                                            <i class="fas fa-graduation-cap"></i> Education
+                                            <span class="help-icon" onclick="showFieldHelp('education')">?</span>
+                                        </label>
+                                        <select id="education" name="education" required>
+                                            <option value="">Select Education</option>
+                                            <option value="High School">High School</option>
+                                            <option value="Bachelor">Bachelor</option>
+                                            <option value="Master">Master</option>
+                                            <option value="PhD">PhD</option>
+                                            <option value="Other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="marital_status">
+                                            <i class="fas fa-ring"></i> Marital Status
+                                            <span class="help-icon" onclick="showFieldHelp('marital_status')">?</span>
+                                        </label>
+                                        <select id="marital_status" name="marital_status" required>
+                                            <option value="">Select Marital Status</option>
+                                            <option value="Single">Single</option>
+                                            <option value="Married">Married</option>
+                                            <option value="Divorced">Divorced</option>
+                                            <option value="Widowed">Widowed</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="occupation">
+                                            <i class="fas fa-briefcase"></i> Occupation
+                                            <span class="help-icon" onclick="showFieldHelp('occupation')">?</span>
+                                        </label>
+                                        <select id="occupation" name="occupation" required>
+                                            <option value="">Select Occupation</option>
+                                            <option value="Employed">Employed</option>
+                                            <option value="Unemployed">Unemployed</option>
+                                            <option value="Student">Student</option>
+                                            <option value="Business">Business</option>
+                                            <option value="Retired">Retired</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="family_size">
+                                            <i class="fas fa-users"></i> Family Size
+                                            <span class="help-icon" onclick="showFieldHelp('family_size')">?</span>
+                                        </label>
+                                        <input type="number" id="family_size" name="family_size" min="1" max="10" required>
+                                    </div>
+                                </div>
+                                <div class="step-actions">
+                                    <button type="button" class="btn btn-primary" onclick="nextStep()">
+                                        <i class="fas fa-arrow-right"></i> Next Step
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Step 2: RFMVDA Metrics -->
+                            <div class="form-step" id="step2" style="display: none;">
+                                <div class="step-header">
+                                    <h3><i class="fas fa-chart-line"></i> Step 2: RFMVDA Metrics</h3>
+                                    <div class="step-indicator">
+                                        <span>1</span>
+                                        <span class="active">2</span>
+                                        <span>3</span>
+                                        <span>4</span>
+                                    </div>
+                                </div>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="recency">
+                                            <i class="fas fa-clock"></i> Recency (days)
+                                            <span class="help-icon" onclick="showFieldHelp('recency')">?</span>
+                                        </label>
+                                        <input type="number" id="recency" name="recency" min="0" max="365" step="0.1" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="frequency">
+                                            <i class="fas fa-redo"></i> Frequency
+                                            <span class="help-icon" onclick="showFieldHelp('frequency')">?</span>
+                                        </label>
+                                        <input type="number" id="frequency" name="frequency" min="0" max="100" step="0.1" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="monetary">
+                                            <i class="fas fa-dollar-sign"></i> Monetary ($)
+                                            <span class="help-icon" onclick="showFieldHelp('monetary')">?</span>
+                                        </label>
+                                        <input type="number" id="monetary" name="monetary" min="0" max="100000" step="0.01" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="visits">
+                                            <i class="fas fa-eye"></i> Visits
+                                            <span class="help-icon" onclick="showFieldHelp('visits')">?</span>
+                                        </label>
+                                        <input type="number" id="visits" name="visits" min="0" max="1000" step="0.1" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="duration">
+                                            <i class="fas fa-hourglass-half"></i> Duration (minutes)
+                                            <span class="help-icon" onclick="showFieldHelp('duration')">?</span>
+                                        </label>
+                                        <input type="number" id="duration" name="duration" min="0" max="1000" step="0.1" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="actions">
+                                            <i class="fas fa-mouse-pointer"></i> Actions
+                                            <span class="help-icon" onclick="showFieldHelp('actions')">?</span>
+                                        </label>
+                                        <input type="number" id="actions" name="actions" min="0" max="1000" step="0.1" required>
+                                    </div>
+                                </div>
+                                <div class="step-actions">
+                                    <button type="button" class="btn btn-outline" onclick="previousStep()">
+                                        <i class="fas fa-arrow-left"></i> Previous
+                                    </button>
+                                    <button type="button" class="btn btn-primary" onclick="nextStep()">
+                                        <i class="fas fa-arrow-right"></i> Next Step
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Step 3: Behavioral Patterns -->
+                            <div class="form-step" id="step3" style="display: none;">
+                                <div class="step-header">
+                                    <h3><i class="fas fa-user-cog"></i> Step 3: Behavioral Patterns</h3>
+                                    <div class="step-indicator">
+                                        <span>1</span>
+                                        <span>2</span>
+                                        <span class="active">3</span>
+                                        <span>4</span>
+                                    </div>
+                                </div>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="avg_cart_value">
+                                            <i class="fas fa-shopping-cart"></i> Average Cart Value ($)
+                                            <span class="help-icon" onclick="showFieldHelp('avg_cart_value')">?</span>
+                                        </label>
+                                        <input type="number" id="avg_cart_value" name="avg_cart_value" min="0" max="10000" step="0.01" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cart_abandonment_rate">
+                                            <i class="fas fa-times-circle"></i> Cart Abandonment Rate
+                                            <span class="help-icon" onclick="showFieldHelp('cart_abandonment_rate')">?</span>
+                                        </label>
+                                        <input type="number" id="cart_abandonment_rate" name="cart_abandonment_rate" min="0" max="1" step="0.01" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="product_category_preference">
+                                            <i class="fas fa-tag"></i> Product Category Preference
+                                            <span class="help-icon" onclick="showFieldHelp('product_category_preference')">?</span>
+                                        </label>
+                                        <select id="product_category_preference" name="product_category_preference" required>
+                                            <option value="">Select Category</option>
+                                            <option value="Electronics">Electronics</option>
+                                            <option value="Clothing">Clothing</option>
+                                            <option value="Home">Home</option>
+                                            <option value="Books">Books</option>
+                                            <option value="Sports">Sports</option>
+                                            <option value="Beauty">Beauty</option>
+                                            <option value="Toys">Toys</option>
+                                            <option value="Food">Food</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="preferred_device">
+                                            <i class="fas fa-mobile-alt"></i> Preferred Device
+                                            <span class="help-icon" onclick="showFieldHelp('preferred_device')">?</span>
+                                        </label>
+                                        <select id="preferred_device" name="preferred_device" required>
+                                            <option value="">Select Device</option>
+                                            <option value="Mobile">Mobile</option>
+                                            <option value="Desktop">Desktop</option>
+                                            <option value="Tablet">Tablet</option>
+                                            <option value="Smart TV">Smart TV</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="preferred_time">
+                                            <i class="fas fa-clock"></i> Preferred Time
+                                            <span class="help-icon" onclick="showFieldHelp('preferred_time')">?</span>
+                                        </label>
+                                        <select id="preferred_time" name="preferred_time" required>
+                                            <option value="">Select Time</option>
+                                            <option value="Morning">Morning</option>
+                                            <option value="Afternoon">Afternoon</option>
+                                            <option value="Evening">Evening</option>
+                                            <option value="Night">Night</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="email_engagement">
+                                            <i class="fas fa-envelope"></i> Email Engagement
+                                            <span class="help-icon" onclick="showFieldHelp('email_engagement')">?</span>
+                                        </label>
+                                        <input type="number" id="email_engagement" name="email_engagement" min="0" max="1" step="0.01" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="social_media_engagement">
+                                            <i class="fas fa-share-alt"></i> Social Media Engagement
+                                            <span class="help-icon" onclick="showFieldHelp('social_media_engagement')">?</span>
+                                        </label>
+                                        <input type="number" id="social_media_engagement" name="social_media_engagement" min="0" max="1" step="0.01" required>
+                                    </div>
+                                </div>
+                                <div class="step-actions">
+                                    <button type="button" class="btn btn-outline" onclick="previousStep()">
+                                        <i class="fas fa-arrow-left"></i> Previous
+                                    </button>
+                                    <button type="button" class="btn btn-primary" onclick="nextStep()">
+                                        <i class="fas fa-arrow-right"></i> Next Step
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Step 4: Review and Predict -->
+                            <div class="form-step" id="step4" style="display: none;">
+                                <div class="step-header">
+                                    <h3><i class="fas fa-check-circle"></i> Step 4: Review and Predict</h3>
+                                    <div class="step-indicator">
+                                        <span>1</span>
+                                        <span>2</span>
+                                        <span>3</span>
+                                        <span class="active">4</span>
+                                    </div>
+                                </div>
+                                <div class="review-section">
+                                    <div class="summary-card">
+                                        <h4><i class="fas fa-clipboard-list"></i> Summary</h4>
+                                        <div id="summaryContent" class="summary-content">
+                                            <!-- Summary will be populated here -->
+                                        </div>
+                                    </div>
+                                    <div class="action-buttons">
+                                        <button type="button" class="btn btn-outline" onclick="loadSampleData()">
+                                            <i class="fas fa-database"></i> Load Sample Data
+                                        </button>
+                                        <button type="submit" class="btn btn-primary">
+                                            <i class="fas fa-magic"></i> Predict Segment
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Prediction Result -->
+                <div id="predictionResult" class="card" style="display: none;">
+                    <div class="card-header">
+                        <h2><i class="fas fa-chart-pie"></i> Prediction Result</h2>
+                        <button class="btn btn-outline btn-sm" onclick="resetForm()">
+                            <i class="fas fa-redo"></i> New Prediction
+                        </button>
+                    </div>
+                    <div class="card-body">
+                        <div class="result-content">
+                            <div class="result-main">
+                                <div class="segment-result">
+                                    <h3>Predicted Segment</h3>
+                                    <div id="predictedSegment" class="segment-name">
+                                        <!-- Segment will be displayed here -->
+                                    </div>
+                                    <div class="confidence-score">
+                                        <span>Confidence:</span>
+                                        <span id="confidenceScore">0%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="result-details">
+                                <div class="probabilities">
+                                    <h4>Class Probabilities</h4>
+                                    <div id="classProbabilities" class="probability-list">
+                                        <!-- Probabilities will be displayed here -->
+                                    </div>
+                                </div>
+                                <div class="insights">
+                                    <h4>Segment Insights</h4>
+                                    <div id="segmentInsights" class="insight-list">
+                                        <!-- Insights will be displayed here -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Analytics Dashboard -->
+            <section id="analyticsSection" class="analytics-section" style="display: none;">
+                <div class="card">
+                    <div class="card-header">
+                        <h2><i class="fas fa-chart-bar"></i> Analytics Dashboard</h2>
+                        <button class="btn btn-outline btn-sm" onclick="backToWelcome()">
+                            <i class="fas fa-arrow-left"></i> Back
+                        </button>
+                    </div>
+                    <div class="card-body">
+                        <div class="analytics-grid">
+                            <!-- Key Metrics -->
+                            <div class="analytics-card">
+                                <h3><i class="fas fa-tachometer-alt"></i> Key Metrics</h3>
+                                <div class="metrics-grid">
+                                    <div class="metric">
+                                        <span class="metric-label">Avg Confidence</span>
+                                        <span id="avgConfidence" class="metric-value">0%</span>
+                                    </div>
+                                    <div class="metric">
+                                        <span class="metric-label">Total Predictions</span>
+                                        <span id="totalPredictions" class="metric-value">0</span>
+                                    </div>
+                                    <div class="metric">
+                                        <span class="metric-label">Model Accuracy</span>
+                                        <span id="modelAccuracy" class="metric-value">95%</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Segment Distribution -->
+                            <div class="analytics-card">
+                                <h3><i class="fas fa-chart-pie"></i> Segment Distribution</h3>
+                                <div class="chart-container">
+                                    <canvas id="segmentChart" width="300" height="200"></canvas>
+                                </div>
+                            </div>
+
+                            <!-- RFMVDA Analysis -->
+                            <div class="analytics-card">
+                                <h3><i class="fas fa-chart-line"></i> RFMVDA Analysis</h3>
+                                <div class="chart-container">
+                                    <canvas id="rfmvdaChart" width="300" height="200"></canvas>
+                                </div>
+                            </div>
+
+                            <!-- Prediction Trends -->
+                            <div class="analytics-card">
+                                <h3><i class="fas fa-chart-area"></i> Prediction Trends</h3>
+                                <div class="chart-container">
+                                    <canvas id="trendsChart" width="300" height="200"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay" style="display: none;">
+        <div class="loading-spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <span>Processing...</span>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <!-- Help Modal -->
+    <div id="helpModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-question-circle"></i> Help</h3>
+                <button class="btn btn-outline btn-sm" onclick="closeHelp()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="help-content">
+                    <h4>Customer Segmentation System</h4>
+                    <p>This system uses RFMVDA analysis to predict customer segments:</p>
+                    <ul>
+                        <li><strong>R</strong>ecency: Days since last purchase</li>
+                        <li><strong>F</strong>requency: Purchase frequency</li>
+                        <li><strong>M</strong>onetary: Total spending</li>
+                        <li><strong>V</strong>isits: Number of visits</li>
+                        <li><strong>D</strong>uration: Average session duration</li>
+                        <li><strong>A</strong>ctions: Number of actions</li>
+                    </ul>
+                    <h4>Customer Segments</h4>
+                    <ul>
+                        <li><strong>VIP</strong>: High-value, frequent shoppers</li>
+                        <li><strong>Loyal</strong>: Regular, engaged customers</li>
+                        <li><strong>Regular</strong>: Average shopping patterns</li>
+                        <li><strong>New</strong>: Recently acquired customers</li>
+                        <li><strong>At-Risk</strong>: Decreasing engagement</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
